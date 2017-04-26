@@ -22,7 +22,7 @@ Unload the module:
 Make a node for the driver:
 `sudo mknod /dev/gpio_driver c 240 0`
 
-Allow for acctions on the driver node( needs review):
+Allow for acctions on the driver node( **needs review**):
 `sudo chmod 777 /dev/gpio_driver`
 
 Remove the node:
