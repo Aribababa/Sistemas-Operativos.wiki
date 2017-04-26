@@ -31,3 +31,6 @@ Remove the node:
 Write from user space to the driver:
 `echo 1 >> /dev/gpio_driver`
 
+Verify kernel version:
+`uname -r`
+
