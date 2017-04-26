@@ -7,3 +7,14 @@ To upgrade or downgrade to this version use the raspi-update tool and the parame
 `sudo raspi-update 5224108`
 
 ## Useful Commands
+Build a kernel module:
+`make -C /lib/modules/$(uname -r)/build M=$(pwd) modules`
+
+Clean the make directory:
+`make -C /lib/modules/$(uname -r)/build M=$(pwd) clean`
+
+Load the module:
+`sudo insmod gpio_driver.ko`
+
+Unload the module:
+`sudo rmmod gpio_driver`
