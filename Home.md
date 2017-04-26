@@ -25,6 +25,9 @@ Make a node for the driver:
 Allow for acctions on the driver node( needs review):
 `sudo chmod 777 /dev/gpio_driver`
 
+Remove the node:
+`sudo rm /dev/gpio_driver`
+
 Write from user space to the driver:
 `echo 1 >> /dev/gpio_driver`
 
