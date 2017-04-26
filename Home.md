@@ -5,3 +5,5 @@ To upgrade or downgrade to this version use the raspi-update tool and the parame
 `sudo apt-get install raspi-update`
 
 `sudo raspi-update 5224108`
+
+## Useful Commands
